@@ -1,0 +1,3 @@
+Using branches allows for multiple developers to work on a project without causing file conflicts.  For example, if two different solutions ended up changing the same file in 2 different ways, git branches allow for the conflict to be addressed.
+
+Additionally, using branches allows for file changes to be separated by features when working in parallel, and can declutter commits to allow for reverting specific features. 
